@@ -13,7 +13,7 @@ Exercise 2
 
 Use a for loop to print even numbers from 2 to 20.
 '''
-for i in range(2, 20, 2):
+for i in range(2, 21, 2):
     print(i)
 
 '''
@@ -23,7 +23,7 @@ Create an array of 5 names.
 
 Use a for loop to print each name.
 '''
-names = ["Themba", "Sihle", "Palesa","Lerato","karabo"]
+names = ["Themba", "Sihle", "Palesa","Lerato","Karabo"]
 for item in names:
     print(item)
     
